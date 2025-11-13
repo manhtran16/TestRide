@@ -1,0 +1,3229 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@example.com",
+      "fullName": "Quản trị viên",
+      "role": "admin",
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "username": "user01",
+      "password": "user123",
+      "email": "user01@example.com",
+      "fullName": "Nguyễn Văn A",
+      "role": "admin",
+      "createdAt": "2024-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "3",
+      "username": "user02",
+      "password": "user123",
+      "email": "user02@example.com",
+      "fullName": "Trần Thị B",
+      "role": "user",
+      "createdAt": "2024-01-03T00:00:00.000Z"
+    },
+    {
+      "id": "4",
+      "username": "user03",
+      "password": "user123",
+      "email": "user03@example.com",
+      "fullName": "Lê Văn C",
+      "role": "user",
+      "createdAt": "2024-01-04T00:00:00.000Z"
+    },
+    {
+      "id": "5",
+      "username": "user04",
+      "password": "user123",
+      "email": "user04@example.com",
+      "fullName": "Phạm Thị D",
+      "role": "user",
+      "createdAt": "2024-01-05T00:00:00.000Z"
+    },
+    {
+      "id": "6",
+      "username": "user05",
+      "password": "user123",
+      "email": "user05@example.com",
+      "fullName": "Hoàng Văn E",
+      "role": "user",
+      "createdAt": "2024-01-06T00:00:00.000Z"
+    },
+    {
+      "id": "7",
+      "username": "cust5",
+      "password": "user5123",
+      "email": "manhtranduc@gmail.com",
+      "fullName": "Tran Duc Manh",
+      "role": "user",
+      "createdAt": "2025-11-05T12:55:56.273Z"
+    }
+  ],
+  "licenseTypes": [
+    {
+      "id": "a1",
+      "name": "Bằng A1",
+      "description": "Xe mô tô hai bánh có dung tích xi-lanh từ 50 cm³ đến dưới 175 cm³",
+      "passingScore": 21,
+      "totalQuestions": 25,
+      "examDuration": 19
+    },
+    {
+      "id": "a2",
+      "name": "Bằng A2",
+      "description": "Xe mô tô hai bánh có dung tích xi-lanh từ 175 cm³ trở lên và các loại xe quy định cho giấy phép lái xe A1",
+      "passingScore": 23,
+      "totalQuestions": 25,
+      "examDuration": 19
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "licenseType": "a1",
+      "question": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Là người điều khiển phương tiện tham gia giao thông đường bộ.",
+          "isCorrect": false
+        },
+        {
+          "text": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Là người đi bộ trên đường bộ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Người tham gia giao thông đường bộ bao gồm tất cả những người sử dụng đường bộ."
+    },
+    {
+      "id": "2",
+      "licenseType": "a1",
+      "question": "Khái niệm 'Dải phân cách' được hiểu như thế nào là đúng?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Là bộ phận dùng để phân tách làn đường xe cơ giới.",
+          "isCorrect": false
+        },
+        {
+          "text": "Là khoảng trống giữa các làn đường.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Dải phân cách dùng để phân chia hai chiều xe chạy hoặc phân chia phần đường cơ giới và thô sơ."
+    },
+    {
+      "id": "3",
+      "licenseType": "a2",
+      "question": "Khái niệm 'Phương tiện giao thông cơ giới đường bộ' được hiểu như thế nào là đúng?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Gồm xe ô tô; máy kéo; rơ moóc hoặc sơ mi rơ moóc được kéo bởi xe ô tô, máy kéo; xe mô tô hai bánh; xe mô tô ba bánh, xe gắn máy (kể cả xe máy điện) và các loại xe tương tự.",
+          "isCorrect": true
+        },
+        {
+          "text": "Gồm xe ô tô; máy kéo; xe mô tô hai bánh; xe mô tô ba bánh; xe gắn máy; xe cơ giới dành cho người khuyết tật và xe máy chuyên dùng.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chỉ gồm xe ô tô và xe máy.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phương tiện giao thông cơ giới đường bộ bao gồm đầy đủ các loại xe có động cơ (trừ xe máy chuyên dùng)."
+    },
+    {
+      "id": "4",
+      "licenseType": "a1",
+      "question": "Hành vi nào dưới đây bị nghiêm cấm?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đỗ xe trên đường phố.",
+          "isCorrect": false
+        },
+        {
+          "text": "Sử dụng còi và đèn đúng quy định.",
+          "isCorrect": false
+        },
+        {
+          "text": "Lạng lách, đánh võng trên đường bộ.",
+          "isCorrect": true
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Lạng lách, đánh võng là hành vi gây nguy hiểm và bị nghiêm cấm."
+    },
+    {
+      "id": "5",
+      "licenseType": "a1",
+      "question": "Khi điều khiển xe mô tô hai bánh, xe gắn máy, những hành vi nào không được phép?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+          "isCorrect": true
+        },
+        {
+          "text": "Buông một tay khi xe đang chạy.",
+          "isCorrect": false
+        },
+        {
+          "text": "Giảm tốc độ khi cần thiết.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Các hành vi bị nghiêm cấm: buông tay, kéo đẩy, quệt chân chống."
+    },
+    {
+      "id": "6",
+      "licenseType": "a2",
+      "question": "Trên đường một chiều có vạch kẻ phân làn đường, người điều khiển phương tiện phải đi như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phương tiện tốc độ thấp đi bên trái, tốc độ cao đi bên phải.",
+          "isCorrect": false
+        },
+        {
+          "text": "Phương tiện tốc độ thấp đi bên phải trong cùng, tốc độ cao đi bên trái.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đi bất kỳ làn nào tùy ý.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Nguyên tắc chung: Đi bên phải theo chiều đi của mình."
+    },
+    {
+      "id": "7",
+      "licenseType": "a1",
+      "question": "Tốc độ tối đa trong khu dân cư đối với xe mô tô là bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "60 km/h",
+          "isCorrect": false
+        },
+        {
+          "text": "50 km/h",
+          "isCorrect": true
+        },
+        {
+          "text": "40 km/h",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "8",
+      "licenseType": "a1",
+      "question": "Khi chuyển làn đường, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Báo hiệu trước và quan sát an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc nhanh để vượt qua.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chuyển làn đột ngột không cần báo hiệu.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "9",
+      "licenseType": "a2",
+      "question": "Người điều khiển xe mô tô không được chở quá bao nhiêu người?",
+      "image": null,
+      "answers": [
+        {
+          "text": "2 người",
+          "isCorrect": true
+        },
+        {
+          "text": "3 người",
+          "isCorrect": false
+        },
+        {
+          "text": "1 người",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "10",
+      "licenseType": "a2",
+      "question": "Biển báo cấm có hình dạng và màu sắc như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Hình tròn, nền trắng, viền đỏ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Hình tam giác, nền vàng, viền đỏ.",
+          "isCorrect": false
+        },
+        {
+          "text": "Hình chữ nhật, nền xanh, viền trắng.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "11",
+      "licenseType": "a1",
+      "question": "Tại nơi đường bộ giao nhau không có báo hiệu đi theo vòng xuyến, người điều khiển phương tiện phải nhường đường như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Nhường đường cho xe đi từ bên phải đến.",
+          "isCorrect": true
+        },
+        {
+          "text": "Nhường đường cho xe đi từ bên trái đến.",
+          "isCorrect": false
+        },
+        {
+          "text": "Xe nào đến trước đi trước.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "12",
+      "licenseType": "a1",
+      "question": "Người lái xe phải giảm tốc độ đến mức không nguy hiểm trong trường hợp nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Khi có sương mù, mưa to.",
+          "isCorrect": true
+        },
+        {
+          "text": "Khi đường thông thoáng.",
+          "isCorrect": false
+        },
+        {
+          "text": "Khi trời nắng đẹp.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "13",
+      "licenseType": "a2",
+      "question": "Người điều khiển xe mô tô được phép chạy hàng ngang tối đa mấy xe?",
+      "image": null,
+      "answers": [
+        {
+          "text": "2 xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "3 xe.",
+          "isCorrect": false
+        },
+        {
+          "text": "1 xe.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "id": "14",
+      "licenseType": "a2",
+      "question": "Khi muốn chuyển hướng, người lái xe phải thực hiện như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Quan sát, giảm tốc độ và báo hiệu bằng đèn hoặc còi.",
+          "isCorrect": false
+        },
+        {
+          "text": "Quan sát, giảm tốc độ và báo hiệu bằng đèn xi nhan trước khi chuyển hướng.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chuyển hướng ngay không cần quan sát.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "..."
+    },
+    {
+      "licenseType": "a1",
+      "question": "Khi dừng xe, đỗ xe trên đường phố, người lái xe phải tuân theo quy định nào?",
+      "answers": [
+        {
+          "text": "Không được mở cửa xe, để cửa xe ở tư thế mở hoặc bước xuống xe khi chưa đảm bảo an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép mở cửa bất cứ lúc nào.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chỉ cần dừng xe là được.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "...",
+      "id": "15"
+    },
+    {
+      "id": "16",
+      "licenseType": "a1",
+      "question": "Hành vi nào bị nghiêm cấm khi điều khiển phương tiện tham gia giao thông đường bộ?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Thay đổi tốc độ xe đột ngột.",
+          "isCorrect": false
+        },
+        {
+          "text": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+          "isCorrect": true
+        },
+        {
+          "text": "Phanh gấp khi cần thiết.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Đây là câu điểm liệt. Nghiêm cấm lắp đặt, sử dụng còi, đèn sai quy định."
+    },
+    {
+      "id": "17",
+      "licenseType": "a1",
+      "question": "Khi điều khiển xe mô tô, xe gắn máy mà trong máu hoặc hơi thở có nồng độ cồn thì có bị nghiêm cấm không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Bị nghiêm cấm.",
+          "isCorrect": true
+        },
+        {
+          "text": "Không bị nghiêm cấm nếu nồng độ cồn thấp.",
+          "isCorrect": false
+        },
+        {
+          "text": "Chỉ bị cảnh cáo.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Tuyệt đối không sử dụng rượu, bia khi lái xe (nồng độ cồn bằng 0)."
+    },
+    {
+      "id": "18",
+      "licenseType": "a2",
+      "question": "Người lái xe không được quay đầu xe trong các trường hợp nào dưới đây?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Ở khu dân cư đông người.",
+          "isCorrect": false
+        },
+        {
+          "text": "Ở phần đường dành cho người đi bộ qua đường, trên cầu, đầu cầu, gầm cầu vượt, đường cao tốc, trong hầm đường bộ, đường hẹp, đường dốc và tại nơi đường bộ giao nhau cùng mức với đường sắt.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép quay đầu ở mọi nơi nếu quan sát kỹ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Đây là câu điểm liệt. Những khu vực này tuyệt đối cấm quay đầu xe."
+    },
+    {
+      "id": "19",
+      "licenseType": "a2",
+      "question": "Người điều khiển xe mô tô hai bánh, xe gắn máy có được phép sử dụng ô (dù) khi trời mưa không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Được phép nếu đi chậm.",
+          "isCorrect": false
+        },
+        {
+          "text": "Không được phép.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép nếu đường vắng.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Tuyệt đối không được sử dụng ô (dù) khi điều khiển mô tô, xe gắn máy."
+    },
+    {
+      "id": "20",
+      "licenseType": "a1",
+      "question": "Khi đang lái xe trên đường mà gặp người đi bộ qua đường tại nơi không có vạch kẻ đường dành cho người đi bộ, người lái xe phải xử lý như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Bóp còi to để người đi bộ tránh đường.",
+          "isCorrect": false
+        },
+        {
+          "text": "Giảm tốc độ và nhường đường cho người đi bộ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc vượt qua nhanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Đây là câu điểm liệt. Luôn nhường đường cho người đi bộ để đảm bảo an toàn."
+    },
+    {
+      "id": "21",
+      "licenseType": "a1",
+      "question": "Độ tuổi tối thiểu để điều khiển xe mô tô hai bánh có dung tích xi lanh từ 50cm3 đến dưới 175cm3 là bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "16 tuổi",
+          "isCorrect": false
+        },
+        {
+          "text": "18 tuổi",
+          "isCorrect": true
+        },
+        {
+          "text": "21 tuổi",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đủ 18 tuổi trở lên mới được điều khiển xe mô tô từ 50-175cm³."
+    },
+    {
+      "id": "22",
+      "licenseType": "a2",
+      "question": "Biển báo hiệu đường bộ được chia thành mấy nhóm?",
+      "image": null,
+      "answers": [
+        {
+          "text": "3 nhóm",
+          "isCorrect": false
+        },
+        {
+          "text": "4 nhóm",
+          "isCorrect": false
+        },
+        {
+          "text": "5 nhóm",
+          "isCorrect": true
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển báo gồm 5 nhóm: Cấm, Nguy hiểm, Hiệu lệnh, Chỉ dẫn, Phụ."
+    },
+    {
+      "id": "23",
+      "licenseType": "a1",
+      "question": "Khi đèn tín hiệu giao thông có màu đỏ, người lái xe phải xử lý như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Dừng lại trước vạch dừng.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giảm tốc độ rồi vượt qua nếu an toàn.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đèn đỏ nghĩa là phải dừng hoàn toàn."
+    },
+    {
+      "id": "24",
+      "licenseType": "a2",
+      "question": "Khoảng cách an toàn tối thiểu khi đi sau xe khác là bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Tùy thuộc tốc độ và điều kiện đường.",
+          "isCorrect": true
+        },
+        {
+          "text": "10 mét",
+          "isCorrect": false
+        },
+        {
+          "text": "20 mét",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Khoảng cách an toàn phụ thuộc nhiều yếu tố."
+    },
+    {
+      "id": "25",
+      "licenseType": "a1",
+      "question": "Người lái xe được phép sử dụng còi trong trường hợp nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Báo hiệu khi cần thiết để tránh tai nạn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Bất cứ lúc nào.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Chỉ sử dụng còi khi thực sự cần thiết."
+    },
+    {
+      "id": "26",
+      "licenseType": "a2",
+      "question": "Tại đường giao nhau không có tín hiệu, xe nào được quyền đi trước?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Xe bên phải.",
+          "isCorrect": true
+        },
+        {
+          "text": "Xe bên trái.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xe bên phải có quyền ưu tiên."
+    },
+    {
+      "id": "27",
+      "licenseType": "a1",
+      "question": "Khi tham gia giao thông, người lái xe cần mang theo giấy tờ gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giấy phép lái xe, giấy đăng ký xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ cần giấy phép lái xe.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải mang đầy đủ giấy tờ xe và người."
+    },
+    {
+      "id": "28",
+      "licenseType": "a2",
+      "question": "Khi vượt xe khác, người lái xe phải thực hiện như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Vượt bên trái, báo hiệu, đảm bảo an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vượt bên phải nếu thuận tiện.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Luôn vượt bên trái và báo hiệu."
+    },
+    {
+      "id": "29",
+      "licenseType": "a1",
+      "question": "Người điều khiển xe mô tô phải đội mũ bảo hiểm khi nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Luôn luôn khi tham gia giao thông.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ khi đi xa.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Bắt buộc đội mũ bảo hiểm mọi lúc."
+    },
+    {
+      "id": "30",
+      "licenseType": "a2",
+      "question": "Đường dành cho người đi bộ được phân biệt bằng gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Vạch kẻ màu trắng dạng chấm hoặc vạch liền.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vạch kẻ màu vàng.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Vạch màu trắng chỉ đường dành cho người đi bộ."
+    },
+    {
+      "id": "31",
+      "licenseType": "a1",
+      "question": "Khi quan sát gương chiếu hậu, điểm mù là gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Vùng không quan sát được qua gương.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vùng phía trước xe.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Điểm mù là khu vực không thấy được qua gương."
+    },
+    {
+      "id": "32",
+      "licenseType": "a2",
+      "question": "Khi có xe ưu tiên đang phát tín hiệu, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, nhường đường.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tiếp tục đi nếu đang ở làn khác.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải nhường đường cho xe ưu tiên."
+    },
+    {
+      "id": "33",
+      "licenseType": "a1",
+      "question": "Biển báo hình tròn, nền đỏ, viền trắng, có gạch chéo là biển gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Cấm dừng và đỗ xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cấm vượt.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển cấm dừng đỗ xe."
+    },
+    {
+      "id": "34",
+      "licenseType": "a2",
+      "question": "Khi trời tối hoặc sương mù, người lái xe phải bật đèn gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đèn chiếu xa hoặc đèn chiếu gần.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đèn xi nhan.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải bật đèn chiếu sáng khi tầm nhìn hạn chế."
+    },
+    {
+      "id": "35",
+      "licenseType": "a1",
+      "question": "Xe mô tô chở hàng phải chấp hành quy định nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Hàng hóa không vượt quá giới hạn quy định.",
+          "isCorrect": true
+        },
+        {
+          "text": "Không có quy định cụ thể.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Hàng hóa phải đảm bảo an toàn theo quy định."
+    },
+    {
+      "id": "36",
+      "licenseType": "a2",
+      "question": "Tốc độ tối đa cho xe mô tô trên đường cao tốc là bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "80 km/h",
+          "isCorrect": false
+        },
+        {
+          "text": "100 km/h",
+          "isCorrect": true
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xe mô tô tối đa 100 km/h trên cao tốc."
+    },
+    {
+      "id": "37",
+      "licenseType": "a1",
+      "question": "Khi lùi xe, người lái xe phải chú ý điều gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Quan sát phía sau, đảm bảo an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Lùi nhanh để tránh tắc đường.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải quan sát kỹ khi lùi xe."
+    },
+    {
+      "id": "38",
+      "licenseType": "a2",
+      "question": "Vạch kẻ đường màu vàng liền có ý nghĩa gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Cấm vượt hoặc cấm đi vào.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép vượt.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Vạch vàng liền nghĩa là cấm vượt."
+    },
+    {
+      "id": "39",
+      "licenseType": "a1",
+      "question": "Khi thấy biển báo nguy hiểm, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, chuẩn bị xử lý tình huống.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tiếp tục đi với tốc độ bình thường.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển nguy hiểm yêu cầu giảm tốc và cảnh giác."
+    },
+    {
+      "id": "40",
+      "licenseType": "a2",
+      "question": "Khi đèn tín hiệu có hình mũi tên màu xanh, người lái xe được phép làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đi theo hướng mũi tên chỉ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đi bất kỳ hướng nào.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Chỉ được đi theo hướng mũi tên."
+    },
+    {
+      "id": "41",
+      "licenseType": "a1",
+      "question": "Khi đỗ xe trên đường dốc, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Vặn bánh xe vào lề, kéo phanh tay.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ cần tắt máy.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đảm bảo xe không tự lăn."
+    },
+    {
+      "id": "42",
+      "licenseType": "a2",
+      "question": "Biển báo hình tam giác đỉnh hướng xuống có ý nghĩa gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Nhường đường cho xe đi ngược chiều.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được quyền ưu tiên.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển nhường đường cho xe khác."
+    },
+    {
+      "id": "43",
+      "licenseType": "a1",
+      "question": "Khi gặp xe ngược chiều ban đêm, người lái xe phải làm gì với đèn?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Chuyển sang đèn chiếu gần.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giữ nguyên đèn chiếu xa.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Chuyển đèn gần để không làm chói mắt xe ngược chiều."
+    },
+    {
+      "id": "44",
+      "licenseType": "a2",
+      "question": "Người lái xe vi phạm nồng độ cồn bị xử phạt như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phạt tiền và tước giấy phép lái xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ nhắc nhở.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Vi phạm nồng độ cồn bị xử phạt nghiêm khắc."
+    },
+    {
+      "id": "45",
+      "licenseType": "a1",
+      "question": "Khi thấy trẻ em qua đường, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, dừng lại nếu cần.",
+          "isCorrect": true
+        },
+        {
+          "text": "Bấm còi để trẻ tránh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Ưu tiên an toàn cho trẻ em."
+    },
+    {
+      "id": "46",
+      "licenseType": "a2",
+      "question": "Vạch kẻ đường màu trắng đứt quãng có ý nghĩa gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phân chia làn đường, được phép vượt.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cấm vượt.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Vạch trắng đứt quãng cho phép chuyển làn."
+    },
+    {
+      "id": "47",
+      "licenseType": "a1",
+      "question": "Khi xe bị hỏng trên đường, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đưa xe ra khỏi phần đường xe chạy, báo hiệu.",
+          "isCorrect": true
+        },
+        {
+          "text": "Để xe tại chỗ và rời đi.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đảm bảo không gây cản trở giao thông."
+    },
+    {
+      "id": "48",
+      "licenseType": "a2",
+      "question": "Độ tuổi tối thiểu để điều khiển xe mô tô có dung tích từ 175cm³ trở lên là bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "18 tuổi",
+          "isCorrect": true
+        },
+        {
+          "text": "20 tuổi",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đủ 18 tuổi để điều khiển xe bằng A2."
+    },
+    {
+      "id": "49",
+      "licenseType": "a1",
+      "question": "Khi dừng xe chờ đèn đỏ, người lái xe nên làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Dừng đúng vạch, giữ khoảng cách an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vượt lên sát xe phía trước.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Dừng đúng vạch và giữ khoảng cách."
+    },
+    {
+      "id": "50",
+      "licenseType": "a2",
+      "question": "Biển báo hình chữ nhật màu xanh là loại biển gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Biển chỉ dẫn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Biển cấm.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển màu xanh là biển chỉ dẫn."
+    },
+    {
+      "id": "51",
+      "licenseType": "a1",
+      "question": "Khi lái xe trong hầm đường bộ, người lái xe phải chú ý điều gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Bật đèn, giữ khoảng cách, không dừng đỗ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc để qua nhanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Trong hầm phải tuân thủ quy định an toàn."
+    },
+    {
+      "id": "52",
+      "licenseType": "a2",
+      "question": "Xe chạy ban đêm trên đường không có đèn chiếu sáng phải bật đèn gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đèn chiếu xa.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đèn chiếu gần.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đèn chiếu xa để quan sát xa hơn."
+    },
+    {
+      "id": "53",
+      "licenseType": "a1",
+      "question": "Tại ngã tư có đèn tín hiệu, đèn vàng nhấp nháy có nghĩa gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Cảnh báo, chậm lại quan sát.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc vượt qua.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đèn vàng nhấp nháy cảnh báo nguy hiểm."
+    },
+    {
+      "id": "54",
+      "licenseType": "a2",
+      "question": "Khi trời mưa, đường trơn trượt, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, tăng khoảng cách.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giữ nguyên tốc độ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đường trơn cần giảm tốc và cẩn trọng."
+    },
+    {
+      "id": "55",
+      "licenseType": "a1",
+      "question": "Biển báo cấm rẽ trái có hiệu lực đến đâu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đến ngã tư tiếp theo.",
+          "isCorrect": true
+        },
+        {
+          "text": "Trong phạm vi 100m.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển cấm có hiệu lực đến giao lộ kế tiếp."
+    },
+    {
+      "id": "56",
+      "licenseType": "a2",
+      "question": "Khi gặp đoàn xe tang, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được cắt ngang, phải chờ đoàn đi qua.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vượt nhanh qua.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Tôn trọng đoàn tang lễ."
+    },
+    {
+      "id": "57",
+      "licenseType": "a1",
+      "question": "Tại đường giao nhau có vòng xuyến, xe phải đi như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đi theo chiều kim đồng hồ quanh vòng xuyến.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đi ngược chiều kim đồng hồ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Luôn đi theo chiều kim đồng hồ tại vòng xuyến."
+    },
+    {
+      "id": "58",
+      "licenseType": "a2",
+      "question": "Khi điều khiển xe qua đường sắt, người lái xe phải chú ý gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Quan sát, giảm tốc độ, không dừng trên đường ray.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc qua nhanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Qua đường sắt phải hết sức cẩn thận."
+    },
+    {
+      "id": "59",
+      "licenseType": "a1",
+      "question": "Người điều khiển xe mô tô chở người ngồi sau phải đội mũ bảo hiểm không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phải đội mũ bảo hiểm.",
+          "isCorrect": true
+        },
+        {
+          "text": "Không bắt buộc.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Người ngồi sau cũng phải đội mũ bảo hiểm."
+    },
+    {
+      "id": "60",
+      "licenseType": "a2",
+      "question": "Khi xe bị tai nạn, điều đầu tiên cần làm là gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Bảo vệ hiện trường, cấp cứu nạn nhân, báo cơ quan chức năng.",
+          "isCorrect": true
+        },
+        {
+          "text": "Rời khỏi hiện trường.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Ưu tiên cứu người và báo cơ quan chức năng."
+    },
+    {
+      "id": "61",
+      "licenseType": "a1",
+      "question": "Biển báo hình tròn, nền xanh, có hình xe mô tô màu trắng là biển gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Đường dành cho xe mô tô.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cấm xe mô tô.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển chỉ dẫn đường dành riêng."
+    },
+    {
+      "id": "62",
+      "licenseType": "a2",
+      "question": "Khi xe phía trước đang rẽ, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, giữ khoảng cách, không vượt.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vượt nhanh qua bên trái.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Không được vượt khi xe đang rẽ."
+    },
+    {
+      "id": "63",
+      "licenseType": "a1",
+      "question": "Khi dừng xe để cho hành khách lên xuống, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Dừng sát lề đường, bật xi nhan.",
+          "isCorrect": true
+        },
+        {
+          "text": "Dừng giữa đường.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải dừng đúng nơi quy định và an toàn."
+    },
+    {
+      "id": "64",
+      "licenseType": "a2",
+      "question": "Phanh ABS có tác dụng gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Chống bó cứng bánh xe khi phanh gấp.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng lực phanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "ABS giúp xe không bị trượt khi phanh gấp."
+    },
+    {
+      "id": "65",
+      "licenseType": "a1",
+      "question": "Khi thấy xe cứu thương đang phát tín hiệu ưu tiên, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, nhường đường ngay lập tức.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tiếp tục đi.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Phải ưu tiên cho xe cứu thương."
+    },
+    {
+      "id": "66",
+      "licenseType": "a2",
+      "question": "Vạch kẻ đường dạng zigzag màu vàng có ý nghĩa gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Cấm dừng đỗ xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép dừng xe.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Vạch zigzag báo khu vực cấm dừng đỗ."
+    },
+    {
+      "id": "67",
+      "licenseType": "a1",
+      "question": "Khi lái xe vào cua, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ trước khi vào cua, không phanh gấp trong cua.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc khi vào cua.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải giảm tốc độ an toàn trước cua."
+    },
+    {
+      "id": "68",
+      "licenseType": "a2",
+      "question": "Biển báo hình tròn, nền trắng, viền đỏ, chữ số màu đen là biển gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Biển báo giới hạn tốc độ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Biển chỉ dẫn khoảng cách.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển giới hạn tốc độ tối đa."
+    },
+    {
+      "id": "69",
+      "licenseType": "a1",
+      "question": "Khi thay đổi làn đường, người lái xe phải thực hiện như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Quan sát, bật xi nhan, chuyển làn khi an toàn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chuyển làn nhanh không cần báo hiệu.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải báo hiệu và đảm bảo an toàn khi chuyển làn."
+    },
+    {
+      "id": "70",
+      "licenseType": "a2",
+      "question": "Tại đường giao nhau có biển STOP, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Dừng hẳn xe, quan sát trước khi đi tiếp.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giảm tốc độ rồi đi tiếp.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển STOP yêu cầu dừng hẳn xe."
+    },
+    {
+      "id": "71",
+      "licenseType": "a2",
+      "question": "Khi gặp xe công an, xe quân sự đang làm nhiệm vụ khẩn cấp, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Nhường đường ngay lập tức.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giữ tốc độ ban đầu.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Phải ưu tiên cho xe làm nhiệm vụ khẩn cấp."
+    },
+    {
+      "id": "72",
+      "licenseType": "a1",
+      "question": "Xe mô tô được phép kéo theo rơ moóc không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được phép.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép nếu đảm bảo an toàn.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xe mô tô không được kéo rơ moóc."
+    },
+    {
+      "id": "73",
+      "licenseType": "a2",
+      "question": "Khi đèn xi nhan của xe phía trước bật sang phải, người lái xe phải nghĩ gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Xe phía trước sắp rẽ phải hoặc dừng lại.",
+          "isCorrect": true
+        },
+        {
+          "text": "Xe phía trước đang tăng tốc.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xi nhan phải báo hiệu rẽ phải hoặc dừng."
+    },
+    {
+      "id": "74",
+      "licenseType": "a1",
+      "question": "Người lái xe có được phép sử dụng điện thoại khi đang lái xe không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được phép.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép nếu đường vắng.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Tuyệt đối không sử dụng điện thoại khi lái xe."
+    },
+    {
+      "id": "75",
+      "licenseType": "a2",
+      "question": "Khi đỗ xe trên đường phố, người lái xe phải đỗ cách lề đường bao nhiêu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Sát lề đường, không vượt quá 0.25m.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cách lề 1m.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đỗ xe phải sát lề nhất có thể."
+    },
+    {
+      "id": "76",
+      "licenseType": "a1",
+      "question": "Biển báo tam giác đều, nền vàng, viền đỏ là loại biển gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Biển báo nguy hiểm.",
+          "isCorrect": true
+        },
+        {
+          "text": "Biển báo cấm.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển tam giác vàng là biển cảnh báo nguy hiểm."
+    },
+    {
+      "id": "77",
+      "licenseType": "a2",
+      "question": "Khi gặp xe chạy ngược chiều trên đường hẹp, xe nào phải nhường đường?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Xe nào dễ nhường thì nhường.",
+          "isCorrect": true
+        },
+        {
+          "text": "Xe chạy xuống dốc nhường xe lên dốc.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Trên đường hẹp, xe lên dốc được ưu tiên."
+    },
+    {
+      "id": "78",
+      "licenseType": "a1",
+      "question": "Thời hạn sử dụng của giấy phép lái xe hạng A1 là bao lâu?",
+      "image": null,
+      "answers": [
+        {
+          "text": "10 năm.",
+          "isCorrect": true
+        },
+        {
+          "text": "5 năm.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "GPLX hạng A1 có hiệu lực 10 năm."
+    },
+    {
+      "id": "79",
+      "licenseType": "a2",
+      "question": "Khi vào đường cao tốc, người lái xe phải tăng tốc đến mức nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Tăng tốc đến tốc độ tối thiểu quy định.",
+          "isCorrect": true
+        },
+        {
+          "text": "Giữ nguyên tốc độ đang chạy.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đạt tốc độ tối thiểu trước khi nhập làn."
+    },
+    {
+      "id": "80",
+      "licenseType": "a1",
+      "question": "Khi điều khiển xe xuống dốc dài, người lái xe nên làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm số, sử dụng phanh động cơ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tắt máy để xe tự chạy.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Sử dụng phanh động cơ khi xuống dốc dài."
+    },
+    {
+      "id": "81",
+      "licenseType": "a2",
+      "question": "Khi gặp biển báo 'Đường trơn', người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, chuẩn bị xử lý tình huống.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc để qua nhanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Cần giảm tốc và cẩn thận trên đường trơn."
+    },
+    {
+      "id": "82",
+      "licenseType": "a1",
+      "question": "Khi nào người lái xe được phép bấm còi trong khu dân cư?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Chỉ trong trường hợp khẩn cấp.",
+          "isCorrect": true
+        },
+        {
+          "text": "Bất cứ lúc nào.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Hạn chế sử dụng còi trong khu dân cư."
+    },
+    {
+      "id": "83",
+      "licenseType": "a2",
+      "question": "Xe mô tô phải được kiểm định định kỳ mấy năm một lần?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Mỗi năm một lần.",
+          "isCorrect": true
+        },
+        {
+          "text": "2 năm một lần.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xe mô tô kiểm định hàng năm."
+    },
+    {
+      "id": "84",
+      "licenseType": "a1",
+      "question": "Khi gặp đoàn xe tang lễ, xe ưu tiên, xe nào được quyền đi trước?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Xe ưu tiên.",
+          "isCorrect": true
+        },
+        {
+          "text": "Đoàn xe tang lễ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Xe ưu tiên được ưu tiên tuyệt đối."
+    },
+    {
+      "id": "85",
+      "licenseType": "a2",
+      "question": "Biển báo số 'P' trên nền xanh có nghĩa là gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Chỉ dẫn nơi đậu xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cấm đỗ xe.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Biển P chỉ nơi được phép đậu xe."
+    },
+    {
+      "id": "86",
+      "licenseType": "a1",
+      "question": "Khi lái xe ban đêm, khoảng cách nhìn thấy giảm, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ phù hợp với tầm nhìn.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc để về sớm.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Tốc độ phải phù hợp với tầm quan sát."
+    },
+    {
+      "id": "87",
+      "licenseType": "a2",
+      "question": "Khi phanh gấp trên đường ướt, xe có thể bị gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Trượt dài hoặc mất lái.",
+          "isCorrect": true
+        },
+        {
+          "text": "Không ảnh hưởng gì.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Đường ướt dễ bị trượt khi phanh gấp."
+    },
+    {
+      "id": "88",
+      "licenseType": "a1",
+      "question": "Khi tham gia giao thông, người lái xe phải mang theo bảo hiểm xe không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phải mang theo bảo hiểm trách nhiệm dân sự.",
+          "isCorrect": true
+        },
+        {
+          "text": "Không bắt buộc.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Bảo hiểm TNDS là bắt buộc."
+    },
+    {
+      "id": "89",
+      "licenseType": "a2",
+      "question": "Vượt xe trong hầm đường bộ có được phép không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được phép.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép nếu đảm bảo an toàn.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Cấm vượt xe trong hầm đường bộ."
+    },
+    {
+      "id": "90",
+      "licenseType": "a1",
+      "question": "Khi điều khiển xe, tay lái phải giữ như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Hai tay giữ chặt tay lái, vị trí 9 giờ và 3 giờ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Một tay cầm nhẹ là đủ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải giữ tay lái đúng cách để kiểm soát xe."
+    },
+    {
+      "id": "91",
+      "licenseType": "a2",
+      "question": "Khi gặp biển 'Cấm rẽ trái', xe có được phép quay đầu không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được phép quay đầu.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép quay đầu.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Cấm rẽ trái đồng nghĩa cấm quay đầu."
+    },
+    {
+      "id": "92",
+      "licenseType": "a1",
+      "question": "Người điều khiển xe không đội mũ bảo hiểm bị xử phạt như thế nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Phạt tiền và tước giấy phép lái xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ nhắc nhở.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "Không đội mũ bảo hiểm bị phạt nặng."
+    },
+    {
+      "id": "93",
+      "licenseType": "a2",
+      "question": "Khi trời mưa to, tầm nhìn kém, người lái xe nên làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Bật đèn chiếu sáng, giảm tốc độ, có thể dừng lại chờ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Tăng tốc độ để về nhanh.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "An toàn là ưu tiên hàng đầu khi thời tiết xấu."
+    },
+    {
+      "id": "94",
+      "licenseType": "a1",
+      "question": "Đèn báo rẽ phải bật bao lâu trước khi thực hiện rẽ?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Ít nhất 5 giây trước khi rẽ.",
+          "isCorrect": true
+        },
+        {
+          "text": "Bật ngay khi rẽ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải báo hiệu trước đủ thời gian."
+    },
+    {
+      "id": "95",
+      "licenseType": "a2",
+      "question": "Xe mô tô chở hàng cồng kềnh có được phép tham gia giao thông không?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Không được phép nếu vượt quá quy định.",
+          "isCorrect": true
+        },
+        {
+          "text": "Được phép.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Hàng hóa phải đảm bảo quy định an toàn."
+    },
+    {
+      "id": "96",
+      "licenseType": "a1",
+      "question": "Khi gặp xe chở học sinh đang dừng đón trả khách, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Giảm tốc độ, chú ý học sinh băng qua đường.",
+          "isCorrect": true
+        },
+        {
+          "text": "Vượt nhanh qua.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Ưu tiên an toàn cho học sinh."
+    },
+    {
+      "id": "97",
+      "licenseType": "a2",
+      "question": "Khoảng cách phanh an toàn phụ thuộc vào yếu tố nào?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Tốc độ, tình trạng đường, thời tiết, phanh xe.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ phụ thuộc tốc độ.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Khoảng cách phanh chịu ảnh hưởng nhiều yếu tố."
+    },
+    {
+      "id": "98",
+      "licenseType": "a1",
+      "question": "Người lái xe cảm thấy buồn ngủ, mệt mỏi phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Dừng xe, nghỉ ngơi.",
+          "isCorrect": true
+        },
+        {
+          "text": "Cố gắng lái tiếp.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Không lái xe khi mệt mỏi."
+    },
+    {
+      "id": "99",
+      "licenseType": "a2",
+      "question": "Khi dừng đèn đỏ trên đường dốc, người lái xe phải làm gì?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Kéo phanh tay, giữ phanh chân.",
+          "isCorrect": true
+        },
+        {
+          "text": "Chỉ cần để số.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Phải đảm bảo xe không tự lăn trên dốc."
+    },
+    {
+      "id": "100",
+      "licenseType": "a2",
+      "question": "Thế nào là lái xe an toàn và văn minh?",
+      "image": null,
+      "answers": [
+        {
+          "text": "Tuân thủ luật giao thông, tôn trọng người khác, không vi phạm.",
+          "isCorrect": true
+        },
+        {
+          "text": "Lái xe nhanh và khéo léo.",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "Lái xe an toàn là lái xe có ý thức và tuân thủ luật."
+    },
+    {
+      "id": "101",
+      "licenseType": "a1",
+      "question": "123",
+      "answers": [
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "2",
+          "isCorrect": false
+        },
+        {
+          "text": "3",
+          "isCorrect": false
+        },
+        {
+          "text": "4",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": false,
+      "explanation": "5",
+      "image": null
+    },
+    {
+      "id": "102",
+      "licenseType": "a1",
+      "question": "111",
+      "answers": [
+        {
+          "text": "1",
+          "isCorrect": true
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        },
+        {
+          "text": "1",
+          "isCorrect": false
+        }
+      ],
+      "isCritical": true,
+      "explanation": "",
+      "image": null
+    }
+  ],
+  "fixedExams": [
+    {
+      "id": "exam-a1-01",
+      "licenseType": "a1",
+      "name": "Đề thi số 1 - Bằng A1",
+      "description": "Đề thi cố định số 1 cho bằng A1",
+      "questionIds": [
+        "1",
+        "2",
+        "4",
+        "5",
+        "7",
+        "8",
+        "11",
+        "12",
+        "15",
+        "16",
+        "17",
+        "20",
+        "21",
+        "23",
+        "25",
+        "27",
+        "29",
+        "31",
+        "33",
+        "35",
+        "37",
+        "39",
+        "41",
+        "43",
+        "45"
+      ],
+      "passingScore": 21,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "exam-a1-02",
+      "licenseType": "a1",
+      "name": "Đề thi số 2 - Bằng A1",
+      "description": "Đề thi cố định số 2 cho bằng A1",
+      "questionIds": [
+        "1",
+        "4",
+        "5",
+        "7",
+        "11",
+        "12",
+        "15",
+        "16",
+        "17",
+        "20",
+        "21",
+        "23",
+        "25",
+        "27",
+        "29",
+        "31",
+        "33",
+        "35",
+        "37",
+        "39",
+        "41",
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "passingScore": 21,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "exam-a1-03",
+      "licenseType": "a1",
+      "name": "Đề thi số 3 - Bằng A1",
+      "description": "Đề thi cố định số 3 cho bằng A1",
+      "questionIds": [
+        "4",
+        "5",
+        "7",
+        "8",
+        "11",
+        "12",
+        "15",
+        "16",
+        "17",
+        "20",
+        "21",
+        "23",
+        "25",
+        "27",
+        "29",
+        "31",
+        "33",
+        "35",
+        "37",
+        "39",
+        "41",
+        "43",
+        "45",
+        "47",
+        "49"
+      ],
+      "passingScore": 21,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "exam-a2-01",
+      "licenseType": "a2",
+      "name": "Đề thi số 1 - Bằng A2",
+      "description": "Đề thi cố định số 1 cho bằng A2",
+      "questionIds": [
+        "3",
+        "6",
+        "9",
+        "10",
+        "13",
+        "14",
+        "18",
+        "19",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48",
+        "50",
+        "52",
+        "54"
+      ],
+      "passingScore": 23,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "exam-a2-02",
+      "licenseType": "a2",
+      "name": "Đề thi số 2 - Bằng A2",
+      "description": "Đề thi cố định số 2 cho bằng A2",
+      "questionIds": [
+        "3",
+        "6",
+        "9",
+        "10",
+        "13",
+        "14",
+        "18",
+        "19",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48",
+        "50",
+        "52",
+        "56"
+      ],
+      "passingScore": 23,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "exam-a2-03",
+      "licenseType": "a2",
+      "name": "Đề thi số 3 - Bằng A2",
+      "description": "Đề thi cố định số 3 cho bằng A2",
+      "questionIds": [
+        "3",
+        "6",
+        "9",
+        "10",
+        "13",
+        "14",
+        "18",
+        "19",
+        "22",
+        "24",
+        "26",
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38",
+        "40",
+        "42",
+        "44",
+        "46",
+        "48",
+        "50",
+        "54",
+        "58"
+      ],
+      "passingScore": 23,
+      "examDuration": 19,
+      "createdAt": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "examResults": [
+    {
+      "id": "1",
+      "userId": "2",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-01",
+      "examName": "Đề thi số 1 - Bằng A1",
+      "totalQuestions": 3,
+      "correctAnswers": 2,
+      "wrongAnswers": 1,
+      "criticalErrors": 1,
+      "score": 2,
+      "isPassed": false,
+      "timeSpent": 900,
+      "answers": [
+        {
+          "questionId": "1",
+          "questionText": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+          "selectedAnswerIndex": 1,
+          "selectedAnswerText": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "correctAnswerIndex": 1,
+          "correctAnswerText": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "allAnswers": [
+            {
+              "text": "Là người điều khiển phương tiện tham gia giao thông đường bộ.",
+              "isCorrect": false
+            },
+            {
+              "text": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+              "isCorrect": true
+            },
+            {
+              "text": "Là người đi bộ trên đường bộ.",
+              "isCorrect": false
+            }
+          ],
+          "explanation": "Người tham gia giao thông đường bộ bao gồm tất cả những người sử dụng đường bộ."
+        },
+        {
+          "questionId": "4",
+          "questionText": "Hành vi nào dưới đây bị nghiêm cấm?",
+          "selectedAnswerIndex": 0,
+          "selectedAnswerText": "Đỗ xe trên đường phố.",
+          "correctAnswerIndex": 2,
+          "correctAnswerText": "Lạng lách, đánh võng trên đường bộ.",
+          "isCorrect": false,
+          "isCritical": false,
+          "allAnswers": [
+            {
+              "text": "Đỗ xe trên đường phố.",
+              "isCorrect": false
+            },
+            {
+              "text": "Sử dụng còi và đèn đúng quy định.",
+              "isCorrect": false
+            },
+            {
+              "text": "Lạng lách, đánh võng trên đường bộ.",
+              "isCorrect": true
+            }
+          ],
+          "explanation": "Lạng lách, đánh võng là hành vi gây nguy hiểm và bị nghiêm cấm."
+        },
+        {
+          "questionId": "16",
+          "questionText": "Hành vi nào bị nghiêm cấm khi điều khiển phương tiện tham gia giao thông đường bộ?",
+          "selectedAnswerIndex": 1,
+          "selectedAnswerText": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+          "correctAnswerIndex": 1,
+          "correctAnswerText": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+          "isCorrect": true,
+          "isCritical": true,
+          "allAnswers": [
+            {
+              "text": "Thay đổi tốc độ xe đột ngột.",
+              "isCorrect": false
+            },
+            {
+              "text": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+              "isCorrect": true
+            },
+            {
+              "text": "Phanh gấp khi cần thiết.",
+              "isCorrect": false
+            }
+          ],
+          "explanation": "Đây là câu điểm liệt. Nghiêm cấm lắp đặt, sử dụng còi, đèn sai quy định."
+        }
+      ],
+      "startTime": "2024-01-10T10:00:00.000Z",
+      "endTime": "2024-01-10T10:15:00.000Z",
+      "createdAt": "2024-01-10T10:15:00.000Z"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "licenseType": "a1",
+      "examType": "random",
+      "examName": "Thi thử ngẫu nhiên",
+      "totalQuestions": 25,
+      "correctAnswers": 23,
+      "wrongAnswers": 2,
+      "criticalErrors": 0,
+      "score": 23,
+      "isPassed": true,
+      "timeSpent": 1080,
+      "startTime": "2024-01-15T14:00:00.000Z",
+      "endTime": "2024-01-15T14:18:00.000Z",
+      "createdAt": "2024-01-15T14:18:00.000Z"
+    },
+    {
+      "id": "3",
+      "userId": "3",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-01",
+      "examName": "Đề thi số 1 - Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 24,
+      "wrongAnswers": 1,
+      "criticalErrors": 0,
+      "score": 24,
+      "isPassed": true,
+      "timeSpent": 960,
+      "startTime": "2024-01-12T09:00:00.000Z",
+      "endTime": "2024-01-12T09:16:00.000Z",
+      "createdAt": "2024-01-12T09:16:00.000Z"
+    },
+    {
+      "id": "4",
+      "userId": "3",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-02",
+      "examName": "Đề thi số 2 - Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 20,
+      "wrongAnswers": 5,
+      "criticalErrors": 0,
+      "score": 20,
+      "isPassed": false,
+      "timeSpent": 1140,
+      "startTime": "2024-01-13T10:30:00.000Z",
+      "endTime": "2024-01-13T10:49:00.000Z",
+      "createdAt": "2024-01-13T10:49:00.000Z"
+    },
+    {
+      "id": "5",
+      "userId": "4",
+      "licenseType": "a2",
+      "examType": "fixed",
+      "fixedExamId": "exam-a2-01",
+      "examName": "Đề thi số 1 - Bằng A2",
+      "totalQuestions": 25,
+      "correctAnswers": 25,
+      "wrongAnswers": 0,
+      "criticalErrors": 0,
+      "score": 25,
+      "isPassed": true,
+      "timeSpent": 780,
+      "startTime": "2024-01-14T11:00:00.000Z",
+      "endTime": "2024-01-14T11:13:00.000Z",
+      "createdAt": "2024-01-14T11:13:00.000Z"
+    },
+    {
+      "id": "6",
+      "userId": "4",
+      "licenseType": "a2",
+      "examType": "random",
+      "examName": "Thi thử ngẫu nhiên",
+      "totalQuestions": 25,
+      "correctAnswers": 24,
+      "wrongAnswers": 1,
+      "criticalErrors": 0,
+      "score": 24,
+      "isPassed": true,
+      "timeSpent": 840,
+      "startTime": "2024-01-16T15:00:00.000Z",
+      "endTime": "2024-01-16T15:14:00.000Z",
+      "createdAt": "2024-01-16T15:14:00.000Z"
+    },
+    {
+      "id": "7",
+      "userId": "5",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-03",
+      "examName": "Đề thi số 3 - Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 18,
+      "wrongAnswers": 7,
+      "criticalErrors": 1,
+      "score": 18,
+      "isPassed": false,
+      "timeSpent": 1140,
+      "startTime": "2024-01-17T08:00:00.000Z",
+      "endTime": "2024-01-17T08:19:00.000Z",
+      "createdAt": "2024-01-17T08:19:00.000Z"
+    },
+    {
+      "id": "8",
+      "userId": "5",
+      "licenseType": "a1",
+      "examType": "random",
+      "examName": "Thi thử ngẫu nhiên",
+      "totalQuestions": 25,
+      "correctAnswers": 22,
+      "wrongAnswers": 3,
+      "criticalErrors": 0,
+      "score": 22,
+      "isPassed": true,
+      "timeSpent": 1020,
+      "startTime": "2024-01-18T13:30:00.000Z",
+      "endTime": "2024-01-18T13:47:00.000Z",
+      "createdAt": "2024-01-18T13:47:00.000Z"
+    },
+    {
+      "id": "9",
+      "userId": "6",
+      "licenseType": "a2",
+      "examType": "fixed",
+      "fixedExamId": "exam-a2-02",
+      "examName": "Đề thi số 2 - Bằng A2",
+      "totalQuestions": 25,
+      "correctAnswers": 23,
+      "wrongAnswers": 2,
+      "criticalErrors": 0,
+      "score": 23,
+      "isPassed": true,
+      "timeSpent": 900,
+      "startTime": "2024-01-19T10:00:00.000Z",
+      "endTime": "2024-01-19T10:15:00.000Z",
+      "createdAt": "2024-01-19T10:15:00.000Z"
+    },
+    {
+      "id": "10",
+      "userId": "6",
+      "licenseType": "a2",
+      "examType": "fixed",
+      "fixedExamId": "exam-a2-03",
+      "examName": "Đề thi số 3 - Bằng A2",
+      "totalQuestions": 25,
+      "correctAnswers": 24,
+      "wrongAnswers": 1,
+      "criticalErrors": 0,
+      "score": 24,
+      "isPassed": true,
+      "timeSpent": 870,
+      "startTime": "2024-01-20T14:00:00.000Z",
+      "endTime": "2024-01-20T14:14:30.000Z",
+      "createdAt": "2024-01-20T14:14:30.000Z"
+    },
+    {
+      "id": "11",
+      "userId": "2",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-02",
+      "examName": "Đề thi số 2 - Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 21,
+      "wrongAnswers": 4,
+      "criticalErrors": 0,
+      "score": 21,
+      "isPassed": true,
+      "timeSpent": 1050,
+      "startTime": "2024-01-21T09:00:00.000Z",
+      "endTime": "2024-01-21T09:17:30.000Z",
+      "createdAt": "2024-01-21T09:17:30.000Z"
+    },
+    {
+      "id": "12",
+      "userId": "3",
+      "licenseType": "a1",
+      "examType": "random",
+      "examName": "Thi thử ngẫu nhiên",
+      "totalQuestions": 25,
+      "correctAnswers": 22,
+      "wrongAnswers": 3,
+      "criticalErrors": 0,
+      "score": 22,
+      "isPassed": true,
+      "timeSpent": 990,
+      "startTime": "2024-01-22T11:00:00.000Z",
+      "endTime": "2024-01-22T11:16:30.000Z",
+      "createdAt": "2024-01-22T11:16:30.000Z"
+    },
+    {
+      "id": "d6ca",
+      "userId": "7",
+      "licenseType": "a1",
+      "examType": "fixed",
+      "fixedExamId": "exam-a1-01",
+      "examName": "Đề thi số 1 - Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 13,
+      "wrongAnswers": 2,
+      "criticalErrors": 0,
+      "score": 13,
+      "isPassed": false,
+      "timeSpent": 44,
+      "answers": [
+        {
+          "questionId": "1",
+          "question": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là người điều khiển phương tiện tham gia giao thông đường bộ.",
+          "correctAnswer": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "Người tham gia giao thông đường bộ bao gồm tất cả những người sử dụng đường bộ."
+        },
+        {
+          "questionId": "16",
+          "question": "Hành vi nào bị nghiêm cấm khi điều khiển phương tiện tham gia giao thông đường bộ?",
+          "userAnswer": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+          "correctAnswer": "Lắp đặt, sử dụng còi, đèn không đúng thiết kế của nhà sản xuất đối với từng loại xe cơ giới.",
+          "isCorrect": true,
+          "isCritical": true,
+          "explanation": "Đây là câu điểm liệt. Nghiêm cấm lắp đặt, sử dụng còi, đèn sai quy định."
+        },
+        {
+          "questionId": "2",
+          "question": "Khái niệm 'Dải phân cách' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "correctAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Dải phân cách dùng để phân chia hai chiều xe chạy hoặc phân chia phần đường cơ giới và thô sơ."
+        },
+        {
+          "questionId": "5",
+          "question": "Khi điều khiển xe mô tô hai bánh, xe gắn máy, những hành vi nào không được phép?",
+          "userAnswer": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+          "correctAnswer": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Các hành vi bị nghiêm cấm: buông tay, kéo đẩy, quệt chân chống."
+        },
+        {
+          "questionId": "17",
+          "question": "Khi điều khiển xe mô tô, xe gắn máy mà trong máu hoặc hơi thở có nồng độ cồn thì có bị nghiêm cấm không?",
+          "userAnswer": "Bị nghiêm cấm.",
+          "correctAnswer": "Bị nghiêm cấm.",
+          "isCorrect": true,
+          "isCritical": true,
+          "explanation": "Tuyệt đối không sử dụng rượu, bia khi lái xe (nồng độ cồn bằng 0)."
+        },
+        {
+          "questionId": "7",
+          "question": "Tốc độ tối đa trong khu dân cư đối với xe mô tô là bao nhiêu?",
+          "userAnswer": "60 km/h",
+          "correctAnswer": "50 km/h",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "8",
+          "question": "Khi chuyển làn đường, người lái xe phải làm gì?",
+          "userAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "correctAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "11",
+          "question": "Tại nơi đường bộ giao nhau không có báo hiệu đi theo vòng xuyến, người điều khiển phương tiện phải nhường đường như thế nào?",
+          "userAnswer": "Nhường đường cho xe đi từ bên phải đến.",
+          "correctAnswer": "Nhường đường cho xe đi từ bên phải đến.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "12",
+          "question": "Người lái xe phải giảm tốc độ đến mức không nguy hiểm trong trường hợp nào?",
+          "userAnswer": "Khi có sương mù, mưa to.",
+          "correctAnswer": "Khi có sương mù, mưa to.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "15",
+          "question": "Khi dừng xe, đỗ xe trên đường phố, người lái xe phải tuân theo quy định nào?",
+          "userAnswer": "Không được mở cửa xe, để cửa xe ở tư thế mở hoặc bước xuống xe khi chưa đảm bảo an toàn.",
+          "correctAnswer": "Không được mở cửa xe, để cửa xe ở tư thế mở hoặc bước xuống xe khi chưa đảm bảo an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "21",
+          "question": "Độ tuổi tối thiểu để điều khiển xe mô tô hai bánh có dung tích xi lanh từ 50cm3 đến dưới 175cm3 là bao nhiêu?",
+          "userAnswer": "18 tuổi",
+          "correctAnswer": "18 tuổi",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải đủ 18 tuổi trở lên mới được điều khiển xe mô tô từ 50-175cm³."
+        },
+        {
+          "questionId": "23",
+          "question": "Khi đèn tín hiệu giao thông có màu đỏ, người lái xe phải xử lý như thế nào?",
+          "userAnswer": "Dừng lại trước vạch dừng.",
+          "correctAnswer": "Dừng lại trước vạch dừng.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Đèn đỏ nghĩa là phải dừng hoàn toàn."
+        },
+        {
+          "questionId": "25",
+          "question": "Người lái xe được phép sử dụng còi trong trường hợp nào?",
+          "userAnswer": "Báo hiệu khi cần thiết để tránh tai nạn.",
+          "correctAnswer": "Báo hiệu khi cần thiết để tránh tai nạn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Chỉ sử dụng còi khi thực sự cần thiết."
+        },
+        {
+          "questionId": "27",
+          "question": "Khi tham gia giao thông, người lái xe cần mang theo giấy tờ gì?",
+          "userAnswer": "Giấy phép lái xe, giấy đăng ký xe.",
+          "correctAnswer": "Giấy phép lái xe, giấy đăng ký xe.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải mang đầy đủ giấy tờ xe và người."
+        },
+        {
+          "questionId": "29",
+          "question": "Người điều khiển xe mô tô phải đội mũ bảo hiểm khi nào?",
+          "userAnswer": "Luôn luôn khi tham gia giao thông.",
+          "correctAnswer": "Luôn luôn khi tham gia giao thông.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Bắt buộc đội mũ bảo hiểm mọi lúc."
+        }
+      ],
+      "startTime": "2025-11-05T12:57:20.062Z",
+      "endTime": "2025-11-05T12:58:04.084Z",
+      "createdAt": "2025-11-05T12:58:04.084Z"
+    },
+    {
+      "id": "2d92",
+      "userId": "3",
+      "licenseType": "a1",
+      "examType": "random",
+      "fixedExamId": null,
+      "examName": "Đề thi ngẫu nhiên Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 22,
+      "wrongAnswers": 3,
+      "criticalErrors": 0,
+      "score": 22,
+      "isPassed": true,
+      "timeSpent": 48,
+      "answers": [
+        {
+          "questionId": "78",
+          "question": "Thời hạn sử dụng của giấy phép lái xe hạng A1 là bao lâu?",
+          "userAnswer": "10 năm.",
+          "correctAnswer": "10 năm.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "GPLX hạng A1 có hiệu lực 10 năm."
+        },
+        {
+          "questionId": "57",
+          "question": "Tại đường giao nhau có vòng xuyến, xe phải đi như thế nào?",
+          "userAnswer": "Đi theo chiều kim đồng hồ quanh vòng xuyến.",
+          "correctAnswer": "Đi theo chiều kim đồng hồ quanh vòng xuyến.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Luôn đi theo chiều kim đồng hồ tại vòng xuyến."
+        },
+        {
+          "questionId": "35",
+          "question": "Xe mô tô chở hàng phải chấp hành quy định nào?",
+          "userAnswer": "Hàng hóa không vượt quá giới hạn quy định.",
+          "correctAnswer": "Hàng hóa không vượt quá giới hạn quy định.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Hàng hóa phải đảm bảo an toàn theo quy định."
+        },
+        {
+          "questionId": "47",
+          "question": "Khi xe bị hỏng trên đường, người lái xe phải làm gì?",
+          "userAnswer": "Đưa xe ra khỏi phần đường xe chạy, báo hiệu.",
+          "correctAnswer": "Đưa xe ra khỏi phần đường xe chạy, báo hiệu.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải đảm bảo không gây cản trở giao thông."
+        },
+        {
+          "questionId": "67",
+          "question": "Khi lái xe vào cua, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ trước khi vào cua, không phanh gấp trong cua.",
+          "correctAnswer": "Giảm tốc độ trước khi vào cua, không phanh gấp trong cua.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải giảm tốc độ an toàn trước cua."
+        },
+        {
+          "questionId": "88",
+          "question": "Khi tham gia giao thông, người lái xe phải mang theo bảo hiểm xe không?",
+          "userAnswer": "Phải mang theo bảo hiểm trách nhiệm dân sự.",
+          "correctAnswer": "Phải mang theo bảo hiểm trách nhiệm dân sự.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Bảo hiểm TNDS là bắt buộc."
+        },
+        {
+          "questionId": "86",
+          "question": "Khi lái xe ban đêm, khoảng cách nhìn thấy giảm, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ phù hợp với tầm nhìn.",
+          "correctAnswer": "Giảm tốc độ phù hợp với tầm nhìn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Tốc độ phải phù hợp với tầm quan sát."
+        },
+        {
+          "questionId": "80",
+          "question": "Khi điều khiển xe xuống dốc dài, người lái xe nên làm gì?",
+          "userAnswer": "Giảm số, sử dụng phanh động cơ.",
+          "correctAnswer": "Giảm số, sử dụng phanh động cơ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Sử dụng phanh động cơ khi xuống dốc dài."
+        },
+        {
+          "questionId": "69",
+          "question": "Khi thay đổi làn đường, người lái xe phải thực hiện như thế nào?",
+          "userAnswer": "Quan sát, bật xi nhan, chuyển làn khi an toàn.",
+          "correctAnswer": "Quan sát, bật xi nhan, chuyển làn khi an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải báo hiệu và đảm bảo an toàn khi chuyển làn."
+        },
+        {
+          "questionId": "33",
+          "question": "Biển báo hình tròn, nền đỏ, viền trắng, có gạch chéo là biển gì?",
+          "userAnswer": "Cấm dừng và đỗ xe.",
+          "correctAnswer": "Cấm dừng và đỗ xe.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Biển cấm dừng đỗ xe."
+        },
+        {
+          "questionId": "1",
+          "question": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là người điều khiển phương tiện tham gia giao thông đường bộ.",
+          "correctAnswer": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "Người tham gia giao thông đường bộ bao gồm tất cả những người sử dụng đường bộ."
+        },
+        {
+          "questionId": "39",
+          "question": "Khi thấy biển báo nguy hiểm, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ, chuẩn bị xử lý tình huống.",
+          "correctAnswer": "Giảm tốc độ, chuẩn bị xử lý tình huống.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Biển nguy hiểm yêu cầu giảm tốc và cảnh giác."
+        },
+        {
+          "questionId": "63",
+          "question": "Khi dừng xe để cho hành khách lên xuống, người lái xe phải làm gì?",
+          "userAnswer": "Dừng sát lề đường, bật xi nhan.",
+          "correctAnswer": "Dừng sát lề đường, bật xi nhan.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải dừng đúng nơi quy định và an toàn."
+        },
+        {
+          "questionId": "21",
+          "question": "Độ tuổi tối thiểu để điều khiển xe mô tô hai bánh có dung tích xi lanh từ 50cm3 đến dưới 175cm3 là bao nhiêu?",
+          "userAnswer": "16 tuổi",
+          "correctAnswer": "18 tuổi",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "Phải đủ 18 tuổi trở lên mới được điều khiển xe mô tô từ 50-175cm³."
+        },
+        {
+          "questionId": "31",
+          "question": "Khi quan sát gương chiếu hậu, điểm mù là gì?",
+          "userAnswer": "Vùng không quan sát được qua gương.",
+          "correctAnswer": "Vùng không quan sát được qua gương.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Điểm mù là khu vực không thấy được qua gương."
+        },
+        {
+          "questionId": "43",
+          "question": "Khi gặp xe ngược chiều ban đêm, người lái xe phải làm gì với đèn?",
+          "userAnswer": "Chuyển sang đèn chiếu gần.",
+          "correctAnswer": "Chuyển sang đèn chiếu gần.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Chuyển đèn gần để không làm chói mắt xe ngược chiều."
+        },
+        {
+          "questionId": "25",
+          "question": "Người lái xe được phép sử dụng còi trong trường hợp nào?",
+          "userAnswer": "Báo hiệu khi cần thiết để tránh tai nạn.",
+          "correctAnswer": "Báo hiệu khi cần thiết để tránh tai nạn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Chỉ sử dụng còi khi thực sự cần thiết."
+        },
+        {
+          "questionId": "51",
+          "question": "Khi lái xe trong hầm đường bộ, người lái xe phải chú ý điều gì?",
+          "userAnswer": "Bật đèn, giữ khoảng cách, không dừng đỗ.",
+          "correctAnswer": "Bật đèn, giữ khoảng cách, không dừng đỗ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Trong hầm phải tuân thủ quy định an toàn."
+        },
+        {
+          "questionId": "2",
+          "question": "Khái niệm 'Dải phân cách' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "correctAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Dải phân cách dùng để phân chia hai chiều xe chạy hoặc phân chia phần đường cơ giới và thô sơ."
+        },
+        {
+          "questionId": "8",
+          "question": "Khi chuyển làn đường, người lái xe phải làm gì?",
+          "userAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "correctAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "4",
+          "question": "Hành vi nào dưới đây bị nghiêm cấm?",
+          "userAnswer": "Đỗ xe trên đường phố.",
+          "correctAnswer": "Lạng lách, đánh võng trên đường bộ.",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "Lạng lách, đánh võng là hành vi gây nguy hiểm và bị nghiêm cấm."
+        },
+        {
+          "questionId": "94",
+          "question": "Đèn báo rẽ phải bật bao lâu trước khi thực hiện rẽ?",
+          "userAnswer": "Ít nhất 5 giây trước khi rẽ.",
+          "correctAnswer": "Ít nhất 5 giây trước khi rẽ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải báo hiệu trước đủ thời gian."
+        },
+        {
+          "questionId": "74",
+          "question": "Người lái xe có được phép sử dụng điện thoại khi đang lái xe không?",
+          "userAnswer": "Không được phép.",
+          "correctAnswer": "Không được phép.",
+          "isCorrect": true,
+          "isCritical": true,
+          "explanation": "Tuyệt đối không sử dụng điện thoại khi lái xe."
+        },
+        {
+          "questionId": "53",
+          "question": "Tại ngã tư có đèn tín hiệu, đèn vàng nhấp nháy có nghĩa gì?",
+          "userAnswer": "Cảnh báo, chậm lại quan sát.",
+          "correctAnswer": "Cảnh báo, chậm lại quan sát.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Đèn vàng nhấp nháy cảnh báo nguy hiểm."
+        },
+        {
+          "questionId": "5",
+          "question": "Khi điều khiển xe mô tô hai bánh, xe gắn máy, những hành vi nào không được phép?",
+          "userAnswer": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+          "correctAnswer": "Buông cả hai tay; sử dụng xe để kéo, đẩy xe khác; sử dụng chân chống hoặc vật khác quệt xuống đường khi xe đang chạy.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Các hành vi bị nghiêm cấm: buông tay, kéo đẩy, quệt chân chống."
+        }
+      ],
+      "startTime": "2025-11-05T13:15:49.171Z",
+      "endTime": "2025-11-05T13:16:37.452Z",
+      "createdAt": "2025-11-05T13:16:37.452Z"
+    },
+    {
+      "id": "ed20",
+      "userId": "3",
+      "licenseType": "a1",
+      "examType": "random",
+      "fixedExamId": null,
+      "examName": "Đề thi ngẫu nhiên Bằng A1",
+      "totalQuestions": 25,
+      "correctAnswers": 21,
+      "wrongAnswers": 4,
+      "criticalErrors": 2,
+      "score": 21,
+      "isPassed": false,
+      "timeSpent": 44,
+      "answers": [
+        {
+          "questionId": "1",
+          "questionText": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+          "question": "Khái niệm 'Người tham gia giao thông đường bộ' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "correctAnswer": "Là người sử dụng đường bộ, gồm người điều khiển, người sử dụng phương tiện tham gia giao thông đường bộ và người đi bộ trên đường bộ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Người tham gia giao thông đường bộ bao gồm tất cả những người sử dụng đường bộ."
+        },
+        {
+          "questionId": "61",
+          "questionText": "Biển báo hình tròn, nền xanh, có hình xe mô tô màu trắng là biển gì?",
+          "question": "Biển báo hình tròn, nền xanh, có hình xe mô tô màu trắng là biển gì?",
+          "userAnswer": "Đường dành cho xe mô tô.",
+          "correctAnswer": "Đường dành cho xe mô tô.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Biển chỉ dẫn đường dành riêng."
+        },
+        {
+          "questionId": "20",
+          "questionText": "Khi đang lái xe trên đường mà gặp người đi bộ qua đường tại nơi không có vạch kẻ đường dành cho người đi bộ, người lái xe phải xử lý như thế nào?",
+          "question": "Khi đang lái xe trên đường mà gặp người đi bộ qua đường tại nơi không có vạch kẻ đường dành cho người đi bộ, người lái xe phải xử lý như thế nào?",
+          "userAnswer": "Tăng tốc vượt qua nhanh.",
+          "correctAnswer": "Giảm tốc độ và nhường đường cho người đi bộ.",
+          "isCorrect": false,
+          "isCritical": true,
+          "explanation": "Đây là câu điểm liệt. Luôn nhường đường cho người đi bộ để đảm bảo an toàn."
+        },
+        {
+          "questionId": "27",
+          "questionText": "Khi tham gia giao thông, người lái xe cần mang theo giấy tờ gì?",
+          "question": "Khi tham gia giao thông, người lái xe cần mang theo giấy tờ gì?",
+          "userAnswer": "Giấy phép lái xe, giấy đăng ký xe.",
+          "correctAnswer": "Giấy phép lái xe, giấy đăng ký xe.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải mang đầy đủ giấy tờ xe và người."
+        },
+        {
+          "questionId": "8",
+          "questionText": "Khi chuyển làn đường, người lái xe phải làm gì?",
+          "question": "Khi chuyển làn đường, người lái xe phải làm gì?",
+          "userAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "correctAnswer": "Báo hiệu trước và quan sát an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "12",
+          "questionText": "Người lái xe phải giảm tốc độ đến mức không nguy hiểm trong trường hợp nào?",
+          "question": "Người lái xe phải giảm tốc độ đến mức không nguy hiểm trong trường hợp nào?",
+          "userAnswer": "Khi đường thông thoáng.",
+          "correctAnswer": "Khi có sương mù, mưa to.",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "57",
+          "questionText": "Tại đường giao nhau có vòng xuyến, xe phải đi như thế nào?",
+          "question": "Tại đường giao nhau có vòng xuyến, xe phải đi như thế nào?",
+          "userAnswer": "Đi theo chiều kim đồng hồ quanh vòng xuyến.",
+          "correctAnswer": "Đi theo chiều kim đồng hồ quanh vòng xuyến.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Luôn đi theo chiều kim đồng hồ tại vòng xuyến."
+        },
+        {
+          "questionId": "45",
+          "questionText": "Khi thấy trẻ em qua đường, người lái xe phải làm gì?",
+          "question": "Khi thấy trẻ em qua đường, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ, dừng lại nếu cần.",
+          "correctAnswer": "Giảm tốc độ, dừng lại nếu cần.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Ưu tiên an toàn cho trẻ em."
+        },
+        {
+          "questionId": "86",
+          "questionText": "Khi lái xe ban đêm, khoảng cách nhìn thấy giảm, người lái xe phải làm gì?",
+          "question": "Khi lái xe ban đêm, khoảng cách nhìn thấy giảm, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ phù hợp với tầm nhìn.",
+          "correctAnswer": "Giảm tốc độ phù hợp với tầm nhìn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Tốc độ phải phù hợp với tầm quan sát."
+        },
+        {
+          "questionId": "96",
+          "questionText": "Khi gặp xe chở học sinh đang dừng đón trả khách, người lái xe phải làm gì?",
+          "question": "Khi gặp xe chở học sinh đang dừng đón trả khách, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ, chú ý học sinh băng qua đường.",
+          "correctAnswer": "Giảm tốc độ, chú ý học sinh băng qua đường.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Ưu tiên an toàn cho học sinh."
+        },
+        {
+          "questionId": "2",
+          "questionText": "Khái niệm 'Dải phân cách' được hiểu như thế nào là đúng?",
+          "question": "Khái niệm 'Dải phân cách' được hiểu như thế nào là đúng?",
+          "userAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "correctAnswer": "Là bộ phận để phân chia mặt đường thành hai chiều xe chạy riêng biệt hoặc để phân chia phần đường của xe cơ giới và xe thô sơ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Dải phân cách dùng để phân chia hai chiều xe chạy hoặc phân chia phần đường cơ giới và thô sơ."
+        },
+        {
+          "questionId": "7",
+          "questionText": "Tốc độ tối đa trong khu dân cư đối với xe mô tô là bao nhiêu?",
+          "question": "Tốc độ tối đa trong khu dân cư đối với xe mô tô là bao nhiêu?",
+          "userAnswer": "60 km/h",
+          "correctAnswer": "50 km/h",
+          "isCorrect": false,
+          "isCritical": false,
+          "explanation": "..."
+        },
+        {
+          "questionId": "90",
+          "questionText": "Khi điều khiển xe, tay lái phải giữ như thế nào?",
+          "question": "Khi điều khiển xe, tay lái phải giữ như thế nào?",
+          "userAnswer": "Hai tay giữ chặt tay lái, vị trí 9 giờ và 3 giờ.",
+          "correctAnswer": "Hai tay giữ chặt tay lái, vị trí 9 giờ và 3 giờ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải giữ tay lái đúng cách để kiểm soát xe."
+        },
+        {
+          "questionId": "78",
+          "questionText": "Thời hạn sử dụng của giấy phép lái xe hạng A1 là bao lâu?",
+          "question": "Thời hạn sử dụng của giấy phép lái xe hạng A1 là bao lâu?",
+          "userAnswer": "10 năm.",
+          "correctAnswer": "10 năm.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "GPLX hạng A1 có hiệu lực 10 năm."
+        },
+        {
+          "questionId": "80",
+          "questionText": "Khi điều khiển xe xuống dốc dài, người lái xe nên làm gì?",
+          "question": "Khi điều khiển xe xuống dốc dài, người lái xe nên làm gì?",
+          "userAnswer": "Giảm số, sử dụng phanh động cơ.",
+          "correctAnswer": "Giảm số, sử dụng phanh động cơ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Sử dụng phanh động cơ khi xuống dốc dài."
+        },
+        {
+          "questionId": "51",
+          "questionText": "Khi lái xe trong hầm đường bộ, người lái xe phải chú ý điều gì?",
+          "question": "Khi lái xe trong hầm đường bộ, người lái xe phải chú ý điều gì?",
+          "userAnswer": "Bật đèn, giữ khoảng cách, không dừng đỗ.",
+          "correctAnswer": "Bật đèn, giữ khoảng cách, không dừng đỗ.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Trong hầm phải tuân thủ quy định an toàn."
+        },
+        {
+          "questionId": "74",
+          "questionText": "Người lái xe có được phép sử dụng điện thoại khi đang lái xe không?",
+          "question": "Người lái xe có được phép sử dụng điện thoại khi đang lái xe không?",
+          "userAnswer": "Được phép nếu đường vắng.",
+          "correctAnswer": "Không được phép.",
+          "isCorrect": false,
+          "isCritical": true,
+          "explanation": "Tuyệt đối không sử dụng điện thoại khi lái xe."
+        },
+        {
+          "questionId": "88",
+          "questionText": "Khi tham gia giao thông, người lái xe phải mang theo bảo hiểm xe không?",
+          "question": "Khi tham gia giao thông, người lái xe phải mang theo bảo hiểm xe không?",
+          "userAnswer": "Phải mang theo bảo hiểm trách nhiệm dân sự.",
+          "correctAnswer": "Phải mang theo bảo hiểm trách nhiệm dân sự.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Bảo hiểm TNDS là bắt buộc."
+        },
+        {
+          "questionId": "69",
+          "questionText": "Khi thay đổi làn đường, người lái xe phải thực hiện như thế nào?",
+          "question": "Khi thay đổi làn đường, người lái xe phải thực hiện như thế nào?",
+          "userAnswer": "Quan sát, bật xi nhan, chuyển làn khi an toàn.",
+          "correctAnswer": "Quan sát, bật xi nhan, chuyển làn khi an toàn.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải báo hiệu và đảm bảo an toàn khi chuyển làn."
+        },
+        {
+          "questionId": "33",
+          "questionText": "Biển báo hình tròn, nền đỏ, viền trắng, có gạch chéo là biển gì?",
+          "question": "Biển báo hình tròn, nền đỏ, viền trắng, có gạch chéo là biển gì?",
+          "userAnswer": "Cấm dừng và đỗ xe.",
+          "correctAnswer": "Cấm dừng và đỗ xe.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Biển cấm dừng đỗ xe."
+        },
+        {
+          "questionId": "98",
+          "questionText": "Người lái xe cảm thấy buồn ngủ, mệt mỏi phải làm gì?",
+          "question": "Người lái xe cảm thấy buồn ngủ, mệt mỏi phải làm gì?",
+          "userAnswer": "Dừng xe, nghỉ ngơi.",
+          "correctAnswer": "Dừng xe, nghỉ ngơi.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Không lái xe khi mệt mỏi."
+        },
+        {
+          "questionId": "43",
+          "questionText": "Khi gặp xe ngược chiều ban đêm, người lái xe phải làm gì với đèn?",
+          "question": "Khi gặp xe ngược chiều ban đêm, người lái xe phải làm gì với đèn?",
+          "userAnswer": "Chuyển sang đèn chiếu gần.",
+          "correctAnswer": "Chuyển sang đèn chiếu gần.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Chuyển đèn gần để không làm chói mắt xe ngược chiều."
+        },
+        {
+          "questionId": "35",
+          "questionText": "Xe mô tô chở hàng phải chấp hành quy định nào?",
+          "question": "Xe mô tô chở hàng phải chấp hành quy định nào?",
+          "userAnswer": "Hàng hóa không vượt quá giới hạn quy định.",
+          "correctAnswer": "Hàng hóa không vượt quá giới hạn quy định.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Hàng hóa phải đảm bảo an toàn theo quy định."
+        },
+        {
+          "questionId": "65",
+          "questionText": "Khi thấy xe cứu thương đang phát tín hiệu ưu tiên, người lái xe phải làm gì?",
+          "question": "Khi thấy xe cứu thương đang phát tín hiệu ưu tiên, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ, nhường đường ngay lập tức.",
+          "correctAnswer": "Giảm tốc độ, nhường đường ngay lập tức.",
+          "isCorrect": true,
+          "isCritical": true,
+          "explanation": "Phải ưu tiên cho xe cứu thương."
+        },
+        {
+          "questionId": "67",
+          "questionText": "Khi lái xe vào cua, người lái xe phải làm gì?",
+          "question": "Khi lái xe vào cua, người lái xe phải làm gì?",
+          "userAnswer": "Giảm tốc độ trước khi vào cua, không phanh gấp trong cua.",
+          "correctAnswer": "Giảm tốc độ trước khi vào cua, không phanh gấp trong cua.",
+          "isCorrect": true,
+          "isCritical": false,
+          "explanation": "Phải giảm tốc độ an toàn trước cua."
+        }
+      ],
+      "startTime": "2025-11-06T09:45:00.269Z",
+      "endTime": "2025-11-06T09:45:44.659Z",
+      "createdAt": "2025-11-06T09:45:44.659Z"
+    }
+  ],
+  "examSettings": [
+    {
+      "id": "1",
+      "licenseType": "a1",
+      "totalQuestions": 25,
+      "criticalQuestions": 2,
+      "passingScore": 21,
+      "examDuration": 19,
+      "maxCriticalErrors": 0
+    },
+    {
+      "id": "2",
+      "licenseType": "a2",
+      "totalQuestions": 25,
+      "criticalQuestions": 2,
+      "passingScore": 23,
+      "examDuration": 19,
+      "maxCriticalErrors": 0
+    }
+  ]
+}
